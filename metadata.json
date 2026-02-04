@@ -1,0 +1,8 @@
+{
+  "name": "Freedom30: Quit Smoking Challenge",
+  "description": "A powerful 30-day motivational companion to help you quit smoking, featuring AI-generated cinematic motivational videos and daily progress tracking.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
